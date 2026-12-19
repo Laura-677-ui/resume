@@ -352,7 +352,13 @@
       "label": "GitHub · 工单系统",
       "url": "https://github.com/Laura-677-ui/appliance-repair",
       "type": "link",
-      "note": "工单系统源码"
+      "note": "GitHub · 工单系统源码"
+    },
+    {
+      "label": "GitHub · 药箱系统",
+      "url": "https://github.com/Laura-677-ui/medicine-management",
+      "type": "link",
+      "note": "GitHub · 药箱管理系统源码"
     }
   ]
 }
