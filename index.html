@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="高心语个人简历 — Java 后端开发，具备 Spring Boot、MySQL、Linux、OpenStack 与 Kubernetes 项目实践。">
+  <meta name="theme-color" content="#f6f7fb">
+  <title>高心语 · 个人简历</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-noise" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="返回首页">
+      <span class="brand-mark">G</span>
+      <span class="brand-text">高心语<span>PORTFOLIO</span></span>
+    </a>
+    <nav class="desktop-nav" aria-label="主导航">
+      <a href="#about">关于</a><a href="#skills">技能</a><a href="#projects">项目</a><a href="#experience">经历</a><a href="#contact">联系</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button" id="themeToggle" type="button" title="切换深色模式" aria-label="切换深色模式">◐</button>
+      <button class="button button-small button-dark" id="editToggle" type="button">编辑简历</button>
+      <button class="icon-button menu-button" id="menuToggle" type="button" aria-label="打开导航" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <nav class="mobile-nav" id="mobileNav" aria-label="移动端导航" hidden>
+    <a href="#about">关于我</a><a href="#skills">技能</a><a href="#projects">项目</a><a href="#experience">经历</a><a href="#contact">联系</a>
+  </nav>
+
+  <main>
+    <section class="hero section-shell" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span><span id="heroStatus">寻找云平台运维 / 运维开发实习机会</span></div>
+        <h1>你好，我是<span class="highlight">高心语</span></h1>
+        <p class="hero-description" id="heroSummary">云计算专业学生，拥有 Linux、OpenStack、Docker、Kubernetes、MySQL 与 Python 自动化实践经验。喜欢把复杂问题拆成可执行步骤，并用项目验证自己的理解。</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#projects">查看项目 <span>↗</span></a>
+          <button class="button button-light" id="copyEmailTop" type="button">复制邮箱</button>
+        </div>
+        <div class="hero-meta" id="heroMeta"></div>
+      </div>
+      <div class="hero-visual" aria-label="技术能力概览">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="profile-card">
+          <img class="avatar avatar-photo" src="assets/photo.jpg" alt="高心语照片">
+          <p class="profile-kicker">CLOUD · DEVELOPER</p>
+          <h2>高心语</h2>
+          <p id="profileRole">云计算 / 运维开发</p>
+          <div class="profile-tags" id="profileTags"></div>
+          <div class="profile-footer"><span>OPEN TO WORK</span><span>2026</span></div>
+        </div>
+        <div class="floating-chip chip-linux"><span>⌘</span> Linux</div>
+        <div class="floating-chip chip-k8s"><span>⎈</span> Kubernetes</div>
+        <div class="floating-chip chip-code"><span>&lt;/&gt;</span> Spring Boot</div>
+      </div>
+    </section>
+
+    <section class="stats-strip section-shell" id="stats" aria-label="项目数据概览"></section>
+
+    <section class="section-shell content-section" id="about">
+      <div class="section-heading">
+        <div><p class="section-kicker">01 / ABOUT</p><h2>关于我</h2></div>
+        <p class="section-note">从云平台部署到业务系统开发，我关注的不只是“能运行”，还有稳定性、可维护性与真实使用体验。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-copy">
+          <p id="aboutText"></p>
+          <div class="about-facts" id="aboutFacts"></div>
+        </div>
+        <aside class="quote-card">
+          <span class="quote-mark">“</span>
+          <p id="personalQuote"></p>
+          <div class="quote-author"><span class="mini-avatar">G</span><div><strong>高心语</strong><small>持续学习 · 认真交付</small></div></div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section-shell content-section" id="skills">
+      <div class="section-heading">
+        <div><p class="section-kicker">02 / SKILLS</p><h2>技能与工具</h2></div>
+        <p class="section-note">按实际项目使用频率与掌握程度组织，避免堆砌名词。</p>
+      </div>
+      <div class="skills-grid" id="skillsGrid"></div>
+    </section>
+
+    <section class="section-shell content-section" id="projects">
+      <div class="section-heading">
+        <div><p class="section-kicker">03 / PROJECTS</p><h2>项目作品</h2></div>
+        <div class="project-filters" id="projectFilters" role="group" aria-label="项目分类筛选"></div>
+      </div>
+      <div class="projects-grid" id="projectsGrid"></div>
+    </section>
+
+    <section class="section-shell content-section" id="media" hidden>
+      <div class="section-heading"><div><p class="section-kicker">MEDIA / LINKS</p><h2>图片与视频</h2></div><p class="section-note">项目截图、演示视频与外部资料，会在这里集中展示。</p></div>
+      <div class="media-gallery" id="mediaGallery"></div>
+    </section>
+
+    <section class="section-shell content-section" id="experience">
+      <div class="section-heading">
+        <div><p class="section-kicker">04 / EXPERIENCE</p><h2>实践与经历</h2></div>
+        <p class="section-note">课程项目、竞赛、实习与认证，共同构成我的技术成长路径。</p>
+      </div>
+      <div class="experience-layout">
+        <div class="timeline" id="timeline"></div>
+        <div class="side-column">
+          <div class="info-card"><p class="card-kicker">EDUCATION</p><h3>教育背景</h3><div id="educationList"></div></div>
+          <div class="info-card"><p class="card-kicker">HONORS</p><h3>证书与荣誉</h3><div id="honorList"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-shell content-section contact-section" id="contact">
+      <div class="contact-card">
+        <div>
+          <p class="section-kicker">05 / CONTACT</p>
+          <h2>一起做点<br>有意思的技术。</h2>
+          <p>如果你正在寻找运维开发、云计算或后端方向的实习生，欢迎联系我。</p>
+        </div>
+        <div class="contact-links" id="contactLinks"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer section-shell">
+    <p>© <span id="currentYear"></span> 高心语 · 用代码构建，用实践验证。</p>
+    <div><button id="exportDataTop" type="button">导出数据</button><button id="printResume" type="button">打印简历</button><a href="#home">回到顶部 ↑</a></div>
+  </footer>
+
+  <button class="edit-fab" id="editFab" type="button" title="编辑简历" aria-label="编辑简历">✎</button>
+
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <aside class="editor-drawer" id="editorDrawer" aria-label="简历编辑器" aria-hidden="true">
+    <div class="drawer-header">
+      <div><p class="section-kicker">RESUME EDITOR</p><h2>编辑简历</h2></div>
+      <button class="icon-button" id="closeEditor" type="button" aria-label="关闭编辑器">×</button>
+    </div>
+    <div class="editor-notice">修改会自动保存在当前浏览器。上传 GitHub 前，请点击“导出数据”，并用导出的 resume-data.json 替换项目中的同名文件。</div>
+    <div class="editor-tabs" id="editorTabs" role="tablist">
+      <button type="button" data-tab="profile" class="active">基本资料</button>
+      <button type="button" data-tab="projects">项目</button>
+      <button type="button" data-tab="skills">技能</button>
+      <button type="button" data-tab="experience">经历</button>
+      <button type="button" data-tab="education">教育</button>
+      <button type="button" data-tab="links">链接媒体</button>
+    </div>
+    <div class="drawer-body" id="editorBody"></div>
+    <div class="drawer-footer">
+      <div><button id="importData" type="button">导入 JSON</button><button id="exportData" type="button">导出 JSON</button><button id="resetData" type="button" class="danger-text">恢复默认</button></div>
+      <button class="button button-dark" id="doneEditing" type="button">完成</button>
+    </div>
+    <input type="file" id="importFile" accept="application/json,.json" hidden>
+  </aside>
+
+  <div class="modal-backdrop" id="projectModal" hidden>
+    <article class="project-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="icon-button modal-close" id="closeProjectModal" type="button" aria-label="关闭项目详情">×</button>
+      <div id="projectModalContent"></div>
+    </article>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <script src="app.js"></script>
+</body>
+</html>

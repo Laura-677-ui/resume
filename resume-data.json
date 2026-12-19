@@ -1,0 +1,358 @@
+{
+  "profile": {
+    "name": "高心语",
+    "role": "Java 后端开发 / 运维开发",
+    "status": "寻找 Java 后端开发 / 运维开发实习机会",
+    "summary": "计算机科学与技术专业学生，具备 Java、Spring Boot、MySQL 项目实践能力，熟悉 Linux、OpenStack、Docker、Kubernetes 与 Python 自动化。希望从事 Java 后端开发或运维开发实习，能够参与接口开发、数据库设计与业务系统实现。",
+    "about": "我就读于本科计算机科学与技术专业，学习路线从 Linux、网络与 OpenStack 私有云出发，逐步延伸到 Docker、Kubernetes、MySQL 高可用和 Python 自动化。使用 Spring Boot、MyBatis-Plus、MySQL 与 Thymeleaf 完成了家电维修工单管理系统，实践了数据库设计、增删改查、角色权限、分页查询、事务与工单状态流转。我希望未来往 Java 后端开发方向发展，同时发挥云计算与运维背景优势。",
+    "quote": "先把问题拆清楚，再把方案跑起来，最后用数据验证结果。",
+    "location": "河北廊坊 · 可接受北京",
+    "phone": "16630688580",
+    "email": "2149730482@qq.com",
+    "availability": "可全职实习",
+    "tags": [
+      "Java",
+      "Spring Boot",
+      "MySQL",
+      "Linux",
+      "OpenStack",
+      "Kubernetes",
+      "Spring Boot"
+    ]
+  },
+  "stats": [
+    {
+      "value": "6+",
+      "label": "技术项目与实践"
+    },
+    {
+      "value": "3",
+      "label": "重点综合项目"
+    },
+    {
+      "value": "2",
+      "label": "认证 / 奖项"
+    },
+    {
+      "value": "2026",
+      "label": "持续学习与交付"
+    }
+  ],
+  "skills": [
+    {
+      "title": "云计算与容器",
+      "icon": "☁",
+      "items": [
+        "OpenStack",
+        "Docker",
+        "Kubernetes",
+        "Ceph",
+        "Ansible",
+        "KVM"
+      ]
+    },
+    {
+      "title": "Linux 与网络",
+      "icon": "⌘",
+      "items": [
+        "Linux 运维",
+        "Shell",
+        "H3C",
+        "VLAN",
+        "路由与 ACL",
+        "Xshell"
+      ]
+    },
+    {
+      "title": "数据库与缓存",
+      "icon": "▤",
+      "items": [
+        "MySQL",
+        "主从复制",
+        "Galera",
+        "Redis",
+        "哨兵模式",
+        "备份恢复"
+      ]
+    },
+    {
+      "title": "后端开发",
+      "icon": "</>",
+      "items": [
+        "Spring Boot",
+        "Spring MVC",
+        "MyBatis-Plus",
+        "Thymeleaf",
+        "Maven",
+        "Git"
+      ]
+    },
+    {
+      "title": "Python 与自动化",
+      "icon": "Py",
+      "items": [
+        "Python",
+        "Requests",
+        "数据处理",
+        "自动化脚本",
+        "JSON",
+        "Tkinter"
+      ]
+    },
+    {
+      "title": "协作与工具",
+      "icon": "✓",
+      "items": [
+        "Git",
+        "GitHub",
+        "Navicat",
+        "IDEA",
+        "PyCharm",
+        "ChatGPT / Copilot"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "基于 Spring Boot 的家电维修工单管理系统",
+      "category": "后端开发",
+      "date": "2026.12",
+      "description": "面向家电维修寄修业务的企业级工单系统，覆盖工单、客户、维修人员、站点和权限管理，支持状态流转与操作日志。",
+      "bullets": [
+        "使用 Spring Boot、MyBatis-Plus、Thymeleaf 与 Spring Security 实现完整 Web 应用。",
+        "设计工单主表与日志表，通过事务保证状态更新和日志写入的一致性。",
+        "实现管理员、调度、维修员、财务四类角色权限，以及分页、模糊查询和逻辑删除。"
+      ],
+      "tags": [
+        "Spring Boot",
+        "MySQL",
+        "MyBatis-Plus",
+        "Spring Security",
+        "Thymeleaf"
+      ],
+      "github": "https://github.com/Laura-677-ui/appliance-repair",
+      "demo": "",
+      "cover": "assets/login.png",
+      "symbol": "↗",
+      "media": [
+        {
+          "type": "image",
+          "url": "assets/login.png",
+          "label": "登录界面截图"
+        }
+      ]
+    },
+    {
+      "title": "基于 Python 的家庭药箱管理系统",
+      "category": "软件开发",
+      "date": "2026.11",
+      "description": "使用 Python 开发的药品信息与家庭药箱管理工具，支持药品录入、有效期管理、临期提醒和数据持久化。",
+      "bullets": [
+        "采集药房网公开药品基础信息，整理药品名称、规格、剂型与生产企业等字段。",
+        "实现家庭药箱增删改查、有效期计算、临期提醒与数据导出。",
+        "通过 JSON 或数据库保存数据，探索桌面工具与 Web 系统之间的业务迁移。"
+      ],
+      "tags": [
+        "Python",
+        "Requests",
+        "JSON",
+        "Tkinter",
+        "数据持久化"
+      ],
+      "github": "https://github.com/Laura-677-ui/medicine-management",
+      "demo": "",
+      "cover": "assets/medicine.png",
+      "symbol": "Py",
+      "media": [
+        {
+          "type": "image",
+          "url": "assets/medicine.png",
+          "label": "药箱管理界面截图"
+        }
+      ]
+    },
+    {
+      "title": "CT 影像病情描述智能分类器",
+      "category": "AI 应用",
+      "date": "2026.10",
+      "description": "输入病情或 CT 影像描述，输出良性与恶性风险概率，并展示模型识别到的关键特征，提供交互式分类体验。",
+      "bullets": [
+        "实现文本输入、清空、样例填充与分类结果展示。",
+        "通过概率条呈现两类风险结果，并提取“边界欠清”等关键特征。",
+        "完成单页交互界面，支持后续扩展更多病情类型。"
+      ],
+      "tags": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "机器学习",
+        "交互设计"
+      ],
+      "github": "https://laura-677-ui.github.io/ct-classifier/",
+      "demo": "https://laura-677-ui.github.io/ct-classifier/",
+      "cover": "assets/ct-classifier.png",
+      "symbol": "AI",
+      "media": [
+        {
+          "type": "image",
+          "url": "assets/ct-classifier.png",
+          "label": "分类器界面截图"
+        }
+      ]
+    },
+    {
+      "title": "OpenStack + Kubernetes 混合云集群运维",
+      "category": "云计算",
+      "date": "2024.01 - 2025.01",
+      "description": "基于 Linux 完成 OpenStack 私有云与 K8s 集群部署，结合 Docker、Ceph 与 Ansible 实现资源编排和自动化配置。",
+      "bullets": [
+        "参与 OpenStack 私有云从 0 到 1 的部署，理解计算、网络、存储与认证服务的协作。",
+        "使用 Docker 与 Kubernetes 完成容器化部署和资源调度。",
+        "编写 Python 脚本完成巡检、备份、日志清理与健康检查。"
+      ],
+      "tags": [
+        "OpenStack",
+        "Kubernetes",
+        "Docker",
+        "Ansible",
+        "Ceph"
+      ],
+      "github": "",
+      "demo": "",
+      "cover": "",
+      "symbol": "⎈",
+      "media": []
+    },
+    {
+      "title": "MySQL / Redis 高可用架构搭建",
+      "category": "数据库",
+      "date": "2024.09 - 2025.01",
+      "description": "搭建 MySQL 主从与 Galera 集群、Redis 哨兵架构，并结合 Python 脚本实现自动化巡检与备份。",
+      "bullets": [
+        "完成 MySQL 主从复制、Galera 集群与 Redis 哨兵模式配置。",
+        "通过自动化脚本将每日集群巡检时间从约 40 分钟压缩到 5 分钟。",
+        "实践数据备份、故障切换与高可用场景下的排错方法。"
+      ],
+      "tags": [
+        "MySQL",
+        "Redis",
+        "Galera",
+        "Python",
+        "高可用"
+      ],
+      "github": "",
+      "demo": "",
+      "cover": "",
+      "symbol": "▤",
+      "media": []
+    },
+    {
+      "title": "H3C 企业级网络规划与运维",
+      "category": "网络",
+      "date": "2023.09 - 2023.12",
+      "description": "完成交换机 VLAN、动态路由与 ACL 策略配置，使用 H3C-CAS 平台进行设备统一管理和故障排查。",
+      "bullets": [
+        "规划局域网拓扑，配置 VLAN、静态 / 动态路由和 ACL 包过滤。",
+        "使用 H3C-CAS 管理网络设备，定位连通性故障。",
+        "形成网络规划、配置验证与故障响应的完整实践流程。"
+      ],
+      "tags": [
+        "H3C",
+        "VLAN",
+        "ACL",
+        "路由",
+        "网络排错"
+      ],
+      "github": "",
+      "demo": "",
+      "cover": "",
+      "symbol": "⌁",
+      "media": []
+    }
+  ],
+  "experience": [
+    {
+      "title": "运维支持助理（实习）",
+      "org": "大连奥品传媒有限公司",
+      "date": "2025.07 - 2026.02",
+      "bullets": [
+        "协助内部服务器日常维护与监控，参与数据备份与恢复流程。",
+        "配合完成 Linux 系统配置、网络连通性测试与基础故障排查。",
+        "参与内部工具平台部署与迭代，积累系统运维和协同交付经验。"
+      ]
+    },
+    {
+      "title": "河北省云计算职业技能大赛",
+      "org": "省赛三等奖 · OpenStack 平台部署运维",
+      "date": "竞赛经历",
+      "bullets": [
+        "参与云计算平台部署与运维实战，强化 OpenStack、容器化与集群管理能力。",
+        "与团队协作完成云环境搭建、调优和问题排查。"
+      ]
+    },
+    {
+      "title": "计算机外部设备装配调试员（高级）",
+      "org": "实训楼 · 硬件与系统集成实践",
+      "date": "培训经历",
+      "bullets": [
+        "主导计算机外部设备装配与调试，建立标准化作业流程。",
+        "获得高级证书，具备硬件排障与系统集成实操能力。"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "school": "燕京理工学院",
+      "major": "计算机科学与技术（本科）",
+      "date": "2026.09 - 2028.09"
+    }
+  ],
+  "honors": [
+    {
+      "title": "华为 HCIA 认证",
+      "detail": "云计算方向"
+    },
+    {
+      "title": "河北省云计算职业技能大赛",
+      "detail": "省赛三等奖"
+    },
+    {
+      "title": "计算机外部设备装配调试员",
+      "detail": "高级证书"
+    },
+    {
+      "title": "普通话水平测试",
+      "detail": "二级甲等"
+    },
+    {
+      "title": "校内奖学金",
+      "detail": "连续多次获得，专业成绩优异"
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub · CT 分类器",
+      "url": "https://laura-677-ui.github.io/ct-classifier/",
+      "type": "link",
+      "note": "CT分类器在线演示"
+    },
+    {
+      "label": "邮箱",
+      "url": "mailto:2149730482@qq.com",
+      "type": "link",
+      "note": "2149730482@qq.com"
+    },
+    {
+      "label": "电话",
+      "url": "tel:16630688580",
+      "type": "link",
+      "note": "16630688580"
+    },
+    {
+      "label": "GitHub · 工单系统",
+      "url": "https://github.com/Laura-677-ui/appliance-repair",
+      "type": "link",
+      "note": "工单系统源码"
+    }
+  ]
+}
